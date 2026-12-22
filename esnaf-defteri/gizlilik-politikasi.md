@@ -53,7 +53,7 @@ Uygulama temel işlevleri için internete ihtiyaç duymaz. İnternet yalnızca �
 |---|---|---|
 | **Google Drive API** (Google LLC) | Drive yedeği açıksa | Yedek dosyası, Google hesabı erişim belirteci |
 | **Google Play** (Google LLC) | Uygulama içi güncelleme kontrolü | Uygulama sürümü, cihaz bilgisi (Google Play'in kendi koşullarına göre) |
-| **Expo Updates** (650 Industries, Inc.) | Uygulama açılırken küçük yazılım güncellemesi kontrolü | Uygulama ve çalışma ortamı sürümü, platform; IP adresi teknik olarak görünür. **Kişisel kayıtlarınız gönderilmez.** |
+| **Expo Updates** (650 Industries, Inc.) | Uygulama açılırken küçük yazılım güncellemesi kontrolü | Uygulama ve çalışma ortamı sürümü, platform ve uygulama kurulurken rastgele oluşturulan, kimliğinizle ilişkilendirilmeyen bir kurulum kimliği; IP adresi teknik olarak görünür. **Kişisel kayıtlarınız gönderilmez.** |
 | **jsDelivr CDN** | Fiş yazdırma için yazı tipinin ilk ve tek seferlik indirilmesi | Standart HTTP isteği (IP adresi teknik olarak görünür) |
 
 Bu hizmetlerin her biri kendi gizlilik politikasına tabidir.
